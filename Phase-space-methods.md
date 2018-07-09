@@ -6,6 +6,8 @@
 
 * [Calculus for Functions of Noncommuting Operators and General Phase-Space Methods in Quantum Mechanics. III. A Generalized Wick Theorem and Multitime Mapping](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.2.2206)
 
+* [A basis‐independent approach to quantum optics](https://aapt.scitation.org/doi/abs/10.1119/1.16731)
+
 # Books
 
 * [Phase Space Methods for Degenerate Quantum Gases](https://global.oup.com/academic/product/phase-space-methods-for-degenerate-quantum-gases-9780199562749)
