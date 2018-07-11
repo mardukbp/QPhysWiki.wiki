@@ -1,6 +1,6 @@
 * [Variable-stepsize Runge–Kutta methods for stochastic Schrödinger equations](https://www.sciencedirect.com/science/article/pii/S0375960105001581)
 
-* [The accurate numerical solution of the Schrödinger equation with an explicitly time-dependent Hamiltonian](https://www.sciencedirect.com/science/article/pii/S0010465514000678#br000035)
+* [The accurate numerical solution of the Schrödinger equation with an explicitly time-dependent Hamiltonian](https://www.sciencedirect.com/science/article/pii/S0010465514000678#br000035) | a numerical scheme based on the constant perturbation method
 
 * [Efficient method to generate time evolution of the Wigner function for open quantum systems](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.92.042122) | an efficient fast-Fourier method for evolving the Wigner function that has a complexity of O(N log N) where N is the size of the array storing the Wigner function
 
