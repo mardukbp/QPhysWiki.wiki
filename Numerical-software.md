@@ -7,3 +7,9 @@
 * [PsiQuaSP](https://github.com/modmido/psiquasp) | A C++ library that exploits the permutation symmetry for identical quantum systems to efficiently simulate Lindblad-type master equations
 
 * [MATSLISE](https://sourceforge.net/projects/matslise/?source=navbar) | a MATLAB package for the numerical study of regular Sturm-Liouville problems, one-dimensional Schrödinger equations, and radial Schrödinger equations with a distorted Coulomb potential
+
+* [CleGo](https://www.sciencedirect.com/science/article/pii/S0010465511001184) | A package for automated computation of Clebsch–Gordan coefficients in tensor product representations for Lie algebras A-G
+
+* [CUBA](http://www.feynarts.de/cuba/) | A library for multidimensional numerical integration
+
+* [LieART](https://arxiv.org/abs/1206.6379) | A Mathematica Application for Lie Algebras and Representation Theory
