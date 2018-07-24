@@ -4,4 +4,10 @@
 
 * [On Bogoliubov transformations. II. The general case](https://www.sciencedirect.com/science/article/pii/0003491678900064)
 
+* [Canonical forms for quadratic Hamiltonians](https://www.sciencedirect.com/science/article/pii/0378437181901643?via=ihub)
+
+* [A note on the diagonalization of quadratic boson and fermion hamiltonians](https://link.springer.com/article/10.1007/BF01315667)
+
+* [Squeezing Bogoliubov transformations on the infinite mode CCR‐algebra](https://aip.scitation.org/doi/abs/10.1063/1.531656)
+
 # Books
