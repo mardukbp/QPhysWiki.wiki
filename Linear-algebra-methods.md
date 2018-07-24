@@ -13,3 +13,5 @@
 # Books
 
 * [Circulant Matrices](https://bookstore.ams.org/chel-338.h)
+
+* [Special Matrices of Mathematical Physics](https://www.worldscientific.com/worldscibooks/10.1142/4772)
