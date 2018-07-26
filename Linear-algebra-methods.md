@@ -10,6 +10,8 @@
 
 * [Squeezing Bogoliubov transformations on the infinite mode CCR‐algebra](https://aip.scitation.org/doi/abs/10.1063/1.531656)
 
+* [The Theory of Matrices](https://bookstore.ams.org/chelgantset/)
+
 # Books
 
 * [Circulant Matrices](https://bookstore.ams.org/chel-338.h)
