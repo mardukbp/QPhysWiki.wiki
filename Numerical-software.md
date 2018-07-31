@@ -12,4 +12,6 @@
 
 * [CUBA](http://www.feynarts.de/cuba/) | A library for multidimensional numerical integration
 
+* [Tasmanian](https://tasmanian.ornl.gov) | A collection of robust libraries for high dimensional integration and interpolation as well as parameter calibration
+
 * [LieART](https://arxiv.org/abs/1206.6379) | A Mathematica Application for Lie Algebras and Representation Theory
