@@ -1,1 +1,3 @@
-* Dattoli and Torre, [Theory and applications of generalized Bessel Functions](https://www.researchgate.net/profile/Giuseppe_Dattoli2/publication/267418840_Theory_and_applications_of_generalized_Bessel_functions/links/548ed8fe0cf214269f258902/Theory-and-applications-of-generalized-Bessel-functions.pdf)
+* G Dattoli and A Torre, [Theory and applications of generalized Bessel Functions](https://www.researchgate.net/profile/Giuseppe_Dattoli2/publication/267418840_Theory_and_applications_of_generalized_Bessel_functions/links/548ed8fe0cf214269f258902/Theory-and-applications-of-generalized-Bessel-functions.pdf)
+
+* A Wünsche, [Laguerre 2D-functions and their application in quantum optics](http://iopscience.iop.org/article/10.1088/0305-4470/31/40/017/meta)
