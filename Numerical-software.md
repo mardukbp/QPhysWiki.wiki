@@ -12,6 +12,8 @@
 
 * [CleGo](https://www.sciencedirect.com/science/article/pii/S0010465511001184) | A package for automated computation of Clebsch–Gordan coefficients in tensor product representations for Lie algebras A-G
 
+* [Stochastic Simulation in Java (SSJ)](http://simul.iro.umontreal.ca/ssj/indexe.html) | A Java library that allows  performing Monte Carlo and quasi-Monte Carlo simulations
+
 * [CUBA](http://www.feynarts.de/cuba/) | A library for multidimensional numerical integration
 
 * [Tasmanian](https://tasmanian.ornl.gov) | A collection of robust libraries for high dimensional integration and interpolation as well as parameter calibration
