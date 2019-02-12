@@ -1,0 +1,1 @@
+[Galoisian approach to integrability of Schrödinger equation](https://www.sciencedirect.com/science/article/pii/S0034487711600190)
