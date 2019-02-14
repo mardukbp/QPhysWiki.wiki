@@ -10,6 +10,8 @@
 
 * [Wigner–Weyl isomorphism for quantum mechanics on Lie groups](https://aip.scitation.org/doi/abs/10.1063/1.1825078)
 
+* [A general theory of phase-space quasiprobability distributions](https://iopscience.iop.org/article/10.1088/0305-4470/31/1/002/meta)
+
 # Books
 
 * [Phase Space Methods for Degenerate Quantum Gases](https://global.oup.com/academic/product/phase-space-methods-for-degenerate-quantum-gases-9780199562749)
