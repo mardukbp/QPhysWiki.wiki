@@ -14,6 +14,8 @@
 
 * [Quantum phase-space representation for curved configuration spaces](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.062117)
 
+* [Mathematical Aspects of the Weyl Correspondence](https://aip.scitation.org/doi/abs/10.1063/1.1704817)
+
 # Books
 
 * [Phase Space Methods for Degenerate Quantum Gases](https://global.oup.com/academic/product/phase-space-methods-for-degenerate-quantum-gases-9780199562749)
