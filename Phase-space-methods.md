@@ -12,6 +12,8 @@
 
 * [A general theory of phase-space quasiprobability distributions](https://iopscience.iop.org/article/10.1088/0305-4470/31/1/002/meta)
 
+* [Quantum phase-space representation for curved configuration spaces](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.062117)
+
 # Books
 
 * [Phase Space Methods for Degenerate Quantum Gases](https://global.oup.com/academic/product/phase-space-methods-for-degenerate-quantum-gases-9780199562749)
