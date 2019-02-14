@@ -8,6 +8,8 @@
 
 * [A basis‐independent approach to quantum optics](https://aapt.scitation.org/doi/abs/10.1119/1.16731)
 
+* [Wigner–Weyl isomorphism for quantum mechanics on Lie groups](https://aip.scitation.org/doi/abs/10.1063/1.1825078)
+
 # Books
 
 * [Phase Space Methods for Degenerate Quantum Gases](https://global.oup.com/academic/product/phase-space-methods-for-degenerate-quantum-gases-9780199562749)
