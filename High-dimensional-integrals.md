@@ -1,0 +1,1 @@
+* [Faster Evaluation of Multidimensional Integrals](https://aip.scitation.org/doi/10.1063/1.168616)
