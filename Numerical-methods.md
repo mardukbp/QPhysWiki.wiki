@@ -6,4 +6,4 @@
 
 * [Lattice Wigner equation](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.97.013308) | a numerical scheme to solve the Wigner equation, based on a lattice discretization of momentum space
 
-* [Time-dependent quantum-mechanical methods for molecular dynamics](https://pubs.acs.org/doi/10.1021/j100319a003)| Discrete representation of phase space using the Fourier method, time propagation using Chebychev expansion, Lanczos recurrence, second-order differences and the split operator
+* [Time-dependent quantum-mechanical methods for molecular dynamics](https://pubs.acs.org/doi/10.1021/j100319a003) | Discrete representation of phase space using the Fourier method, time propagation using Chebychev expansion, Lanczos recurrence, second-order differences and the split operator
