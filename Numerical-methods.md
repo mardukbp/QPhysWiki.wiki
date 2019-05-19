@@ -5,3 +5,5 @@
 * [Efficient method to generate time evolution of the Wigner function for open quantum systems](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.92.042122) | a FFT-based method for evolving the Wigner function that has a complexity of O(N log N) where N is the size of the array storing the Wigner function | [PyCUDA implementation](https://github.com/cabrer7/PyWignerCUDA)
 
 * [Lattice Wigner equation](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.97.013308) | a numerical scheme to solve the Wigner equation, based on a lattice discretization of momentum space
+
+* [Time-dependent quantum-mechanical methods for molecular dynamics](https://pubs.acs.org/doi/10.1021/j100319a003)| Discrete representation of phase space using the Fourier method, time propagation using Chebychev expansion, Lanczos recurrence, second-order differences and the split operator
