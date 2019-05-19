@@ -19,3 +19,5 @@
 * [Tasmanian](https://tasmanian.ornl.gov) | A collection of robust libraries for high dimensional integration and interpolation as well as parameter calibration
 
 * [LieART](https://arxiv.org/abs/1206.6379) | A Mathematica Application for Lie Algebras and Representation Theory
+
+* [WavePacket](https://arxiv.org/abs/1607.01714) | A Matlab package for numerical quantum dynamics
