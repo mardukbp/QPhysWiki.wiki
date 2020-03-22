@@ -1,6 +1,6 @@
 # Books
 
-A. Serafini, Quantum Continuous Variables: A Primer of Theoretical Methods
+[A. Serafini, Quantum Continuous Variables: A Primer of Theoretical Methods](https://www.crcpress.com/Quantum-Continuous-Variables-A-Primer-of-Theoretical-Methods/Serafini/p/book/9781482246346)
 
 # Articles
 
