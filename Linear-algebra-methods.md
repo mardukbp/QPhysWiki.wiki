@@ -10,6 +10,8 @@
 
 * [Squeezing Bogoliubov transformations on the infinite mode CCR‐algebra](https://aip.scitation.org/doi/abs/10.1063/1.531656)
 
+* [Finding the Kraus decomposition from a master equation and vice versa](https://www.tandfonline.com/doi/abs/10.1080/09500340701352581)
+
 
 # Books
 
